@@ -2,6 +2,8 @@
 .claude
 .gemini
 .opencode
+.monkeycode/
+docs/
 
 # IDE and Editors
 **/.idea/
